@@ -47,9 +47,38 @@ La app nunca importa `training/` ni torch: en despliegue solo usa numpy, Pillow,
 
 **URL pública:** https://wdsd-segmentacion-tornillos-entregable-3.onrender.com (plan gratuito; desplegado el 27-nov-2026, prueba de humo APROBADA en `results/despliegue/prueba_humo.md`).
 
-```{admonition} Pendiente
-:class: warning
-- Capturas de pantalla de las cinco páginas, una vez desplegado.
+## Capturas del despliegue
+
+Capturas de pantalla completas de la URL pública, tomadas el 2026-11-28 con Chrome sin interfaz a 1440 px de ancho. Sirven también de plan de contingencia si Render no responde durante la sustentación.
+
+```{figure} figuras/capturas/contexto.png
+:width: 80%
+
+Página **Contexto**: el problema, las preguntas de investigación, la ficha de datos y el pipeline metodológico.
+```
+
+```{figure} figuras/capturas/eda.png
+:width: 80%
+
+Página **EDA**: los filtros globales, el tamaño de los tornillos, el explorador de muestras, la calidad de los datos y el cambio de distribución.
+```
+
+```{figure} figuras/capturas/modelos.png
+:width: 80%
+
+Página **Modelos**: la tabla de líderes (Top 10, baselines y SGW), la predicción en vivo con galería precalculada y el diagnóstico del modelo elegido.
+```
+
+```{figure} figuras/capturas/original.png
+:width: 80%
+
+Página **Modelo original**: la procedencia de SGW, el pseudocódigo, la tabla de pruebas, la robustez y el veredicto.
+```
+
+```{figure} figuras/capturas/ficha.png
+:width: 80%
+
+Página **Ficha del modelo** (*model card*): el uso previsto, los datos, las métricas, las limitaciones y los usos no recomendados.
 ```
 
 ## Memoria e inferencia en vivo

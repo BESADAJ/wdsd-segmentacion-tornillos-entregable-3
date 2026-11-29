@@ -44,7 +44,7 @@
 ## Riesgos y uso responsable
 
 - Un tornillo no detectado puede romper piezas o herir a un operador si el robot fuerza el desensamblado. El modelo pierde cerca de 6 de cada 10 tornillos diminutos y debe usarse con verificación.
-- El dataset no declara licencia: no se redistribuyen sus imágenes.
+- El dataset no declara licencia: no se redistribuye. La galería del dashboard muestra 8 imágenes de test reducidas, con fines ilustrativos.
 
 ## Trabajo futuro
 
@@ -54,4 +54,4 @@
 
 ## Declaración de uso de herramientas de IA
 
-El equipo usó un asistente de IA (Claude) para programar, depurar, redactar y revisar la literatura. Todo el código y las cifras se verificaron ejecutándolos. Las decisiones de diseño y de protocolo quedaron fechadas en git antes de ver los resultados confirmatorios (`experiments/procedencia.md`).
+El equipo usó un asistente de IA (Claude) como herramienta para programar, depurar, redactar y revisar la literatura. Las partes hechas con IA las supervisó el equipo durante todo el proceso: se revisaron y se verificaron ejecutando el código y comparando las cifras. Las decisiones de diseño y de protocolo son del equipo y quedaron fechadas en git antes de ver los resultados confirmatorios (`experiments/procedencia.md`). La declaración firmada está en el capítulo 11.
