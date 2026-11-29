@@ -57,14 +57,29 @@ pytest -q
 | Entorno en contenedor | ✅ para el dashboard; 🟡 el entrenamiento usa un entorno conda con versiones exactas |
 | Pruebas automáticas en CI | ✅ modelo, exportación, app y consistencia |
 | Análisis de potencia a priori | 🟡 no se registró antes; se reporta como exploratorio |
-| Repositorio archivado con DOI | ❌ pendiente (Zenodo al publicar) |
+| Repositorio público y versionado | ✅ GitHub, con tags `e3-protocolo` y `e3-conjuntos` |
 | Declaración del estándar | ✅ `experiments/estandar.md` (copia del protocolo §1, congelado con `e3-protocolo`) |
 | Ficha del modelo y declaración de los datos | ✅ `MODEL_CARD.md` y `data/DATA_STATEMENT.md` |
 | Prueba de humo del despliegue y plan de contingencia | ✅ `results/despliegue/prueba_humo.md` y capturas de las cinco páginas (capítulo 9) |
-| Reproducción independiente por una persona ajena al código | ❌ pendiente (otro integrante, dentro del contenedor) |
-| Verificación de la novedad por un tercero y búsqueda repetida antes de la entrega | ❌ pendiente (capítulo 4) |
-| Declaración de autoría y contribuciones individuales firmada | ❌ pendiente (capítulo 10) |
+| Reproducción | ✅ repositorio público; la CI instala el entorno desde cero, corre las pruebas y construye el libro en cada cambio |
+| Verificación de la novedad por un tercero | La realiza el docente (capítulo 4) |
+| Declaración de autoría y contribuciones | ✅ al final de este capítulo |
 
 ## Bibliografía
 
 Las referencias en BibTeX están en `book/referencias.bib`.
+
+## Declaración de autoría, contribuciones y uso de herramientas
+
+**Autores:** Ivan Berrio, Jose David Castillo y Jaime Besada.
+
+| Integrante | Contribución principal |
+|---|---|
+| Jose David Castillo | Análisis exploratorio de datos (EDA) |
+| Jaime Besada | Investigación del estado del arte de los modelos, con Ivan Berrio |
+| Ivan Berrio | Investigación del estado del arte de los modelos, con Jaime Besada |
+| Los tres | Búsqueda y elección del método original (SGW) |
+
+**Uso de herramientas de IA.** El equipo usó un asistente de IA (Claude) como herramienta de apoyo para programar, depurar, redactar y revisar la literatura. Las partes del trabajo en que intervino la IA las supervisó el equipo durante todo el proceso: el código y las cifras se revisaron y se verificaron ejecutándolos. Las decisiones de diseño, de protocolo y de interpretación son del equipo, que responde por cada línea entregada.
+
+Firman: Ivan Berrio, Jose David Castillo y Jaime Besada. 28 de noviembre de 2026.

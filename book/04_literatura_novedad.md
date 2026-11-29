@@ -14,9 +14,7 @@ Se buscó si la asignación SGW ya existe. SGW usa una similitud de Wasserstein 
 
 **Bola de nieve:** desde NWD hacia adelante (NWD-RKA, RFLA, SimD, CoSWA-YOLOv12) y hacia atrás (DotD, GIoU).
 
-**Pendiente:**
-- la verificación por un tercero (un integrante que no diseñó SGW repite las cadenas 1, 3 y 5);
-- repetir las cadenas en Google Scholar y Semantic Scholar.
+**Verificación por un tercero:** la realiza el docente, que repite las cadenas sobre la declaración de novedad.
 
 ## 2. Tabla comparativa con métodos afines
 

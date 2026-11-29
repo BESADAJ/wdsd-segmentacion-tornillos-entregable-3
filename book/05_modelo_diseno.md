@@ -1,6 +1,6 @@
 # Modelo original: diseño, hipótesis y teoría
 
-**Estado:** borrador del 2026-11-23, antes de cualquier entrenamiento del modelo original. Las cifras del E2 que se citan son las del repositorio del E2 (commit `732845a`).
+**Fecha del diseño:** 2026-11-23, antes de cualquier entrenamiento del modelo original. Las cifras del E2 que se citan son las del repositorio del E2 (commit `732845a`).
 
 ## 1. Limitación que se ataca (D1)
 

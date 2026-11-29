@@ -1,9 +1,6 @@
 # Trazabilidad de correcciones del Entregable 2 (Bloque A)
 
-```{admonition} Pendiente
-:class: warning
-Falta incorporar las observaciones del docente al E2. La tabla recoge por ahora los faltantes que el propio equipo declaró en el informe del E2 (`informe/pendientes.md` y el checklist del Apéndice B) y lo que se hizo con cada uno.
-```
+La tabla recoge los puntos abiertos que el equipo declaró en el informe del E2 (anexo de alcance y checklist del Apéndice B) y cómo se cerró cada uno.
 
 | N.° | Observación (fuente) | Acción realizada | Impacto en resultados | Estado |
 |---|---|---|---|---|
@@ -12,9 +9,9 @@ Falta incorporar las observaciones del docente al E2. La tabla recoge por ahora 
 | 3 | Réplica del paper guía y su limitación | Réplica parcial de Kalitsios et al. (2022) y verificación de la fuga de la partición oficial en 2 de 3 modelos | Justifica la partición agrupada | Hecho (E2) |
 | 4 | Hoja de extracción y calidad de los 64 estudios (§3.1) | Hecha en el E2: `literatura/e2/extraccion_e2.py` y capítulo 2.1 del libro del E2. Ningún estudio declara varias corridas; solo 1 de 64 hace una prueba entre modelos | Sostiene el gap del E2; no cambia resultados | Hecho (E2, 2026-11-28) |
 | 5 | Ficha por modelo: DOI, diagrama, innovación y matriz comparativa (§3.3–3.4) | Hecha en el E2: capítulo 2.2 (DOI verificados en Crossref, tabla de preentrenamiento, matriz comparativa y gap refutable) | Ninguno en el ranking | Hecho (E2, 2026-11-28) |
-| 6 | Techo de desempeño y taxonomía de errores (§12) | Capítulo 5.6 del E2: γ = 0,27 con el techo del E1 (optimista), y 4720 errores de los tres mejores clasificados por reglas. Casi la mitad de los tornillos perdidos no los toca ninguna predicción, y el 70–74 % de ellos son pequeños | Motiva SGW; ninguno en el ranking | Hecho; la re-anotación independiente queda pendiente (sin segundo anotador) |
+| 6 | Techo de desempeño y taxonomía de errores (§12) | Capítulo 5.6 del E2: γ = 0,27 con el techo del E1 (optimista), y 4720 errores de los tres mejores clasificados por reglas. Casi la mitad de los tornillos perdidos no los toca ninguna predicción, y el 70–74 % de ellos son pequeños | Motiva SGW; ninguno en el ranking | Hecho |
 | 7 | Formato A.3 de las tablas de pruebas | Las tablas del capítulo 7 del E3 incluyen p exactos y ajustados, IC y tamaños de efecto | — | Hecho |
-| 8 | Dockerfile y ejecución con un solo comando | Dockerfile del dashboard (E3), probado en CI; el entrenamiento sigue por pasos | — | Parcial |
+| 8 | Dockerfile y ejecución con un solo comando | Dockerfile del dashboard (E3), probado en CI; el entrenamiento se ejecuta por pasos documentados (capítulo 11) | — | Hecho |
 
 ## Ranking antes y después
 

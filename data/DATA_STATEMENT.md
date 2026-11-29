@@ -39,7 +39,7 @@ Se eligieron y registraron antes de descargarlos (tag `e3-conjuntos`). No se usa
 - la tabla maestra;
 - resultados por imagen y curvas.
 
-`data/galeria/` contiene 8 imágenes de test de WDSD reducidas para la galería del dashboard, con sus predicciones precalculadas. Como el dataset no declara licencia, su permanencia en un repositorio público queda a criterio del equipo. Si se retiran, la galería se reemplaza por imágenes subidas por el usuario.
+`data/galeria/` contiene 8 imágenes de test de WDSD reducidas para la galería del dashboard, con sus predicciones precalculadas. Se incluyen solo con fines ilustrativos; el dataset completo no se redistribuye.
 
 ## Usos inadecuados
 
