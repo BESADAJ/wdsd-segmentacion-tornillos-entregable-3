@@ -54,4 +54,4 @@
 
 ## Declaración de uso de herramientas de IA
 
-El equipo usó un asistente de IA (Claude) como herramienta para programar, depurar, redactar y revisar la literatura. Las partes hechas con IA las supervisó el equipo durante todo el proceso: se revisaron y se verificaron ejecutando el código y comparando las cifras. Las decisiones de diseño y de protocolo son del equipo y quedaron fechadas en git antes de ver los resultados confirmatorios (`experiments/procedencia.md`). La declaración firmada está en el capítulo 11.
+El equipo usó un asistente de IA (Claude) como herramienta para programar, depurar, redactar y revisar la literatura. Las partes hechas con IA las supervisó el equipo durante todo el proceso: se revisaron y se verificaron ejecutando el código y comparando las cifras. Las decisiones de diseño y de protocolo son del equipo y quedaron fechadas en git antes de ver los resultados confirmatorios (`experiments/procedencia.md`). La declaración firmada por los tres integrantes está en el capítulo 11: {ref}`declaracion-autoria`.

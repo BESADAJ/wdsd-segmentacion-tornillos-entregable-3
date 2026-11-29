@@ -1,4 +1,4 @@
-# Reproducibilidad y bibliografía
+# Reproducibilidad, bibliografía y declaración de autoría
 
 ## Entornos
 
@@ -63,12 +63,13 @@ pytest -q
 | Prueba de humo del despliegue y plan de contingencia | ✅ `results/despliegue/prueba_humo.md` y capturas de las cinco páginas (capítulo 9) |
 | Reproducción | ✅ repositorio público; la CI instala el entorno desde cero, corre las pruebas y construye el libro en cada cambio |
 | Verificación de la novedad por un tercero | La realiza el docente (capítulo 4) |
-| Declaración de autoría y contribuciones | ✅ al final de este capítulo |
+| Declaración de autoría y contribuciones | ✅ firmada, al final de este capítulo ({ref}`declaracion-autoria`) |
 
 ## Bibliografía
 
 Las referencias en BibTeX están en `book/referencias.bib`.
 
+(declaracion-autoria)=
 ## Declaración de autoría, contribuciones y uso de herramientas
 
 **Autores:** Ivan Berrio, Jose David Castillo y Jaime Besada.

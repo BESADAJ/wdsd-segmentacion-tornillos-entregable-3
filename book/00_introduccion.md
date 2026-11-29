@@ -44,6 +44,6 @@
 | 8 | Evaluación ampliada y robustez |
 | 9 | Dashboard y despliegue |
 | 10 | Conclusiones |
-| 11 | Reproducibilidad |
+| 11 | Reproducibilidad, bibliografía y declaración de autoría firmada ({ref}`declaracion-autoria`) |
 
 **Dashboard:** https://wdsd-segmentacion-tornillos-entregable-3.onrender.com (Render, plan gratuito; capítulo 9).
