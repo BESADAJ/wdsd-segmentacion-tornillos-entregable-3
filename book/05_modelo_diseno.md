@@ -16,9 +16,16 @@
 - La correlación media de errores entre modelos es 0,82.
 - Es decir, la limitación no es de una arquitectura sino de algo común a toda la familia. Lo común a los detectores de dos etapas y a la mayoría de los de una etapa es la **asignación de etiquetas por IoU**.
 
-Pendiente antes de congelar: el piloto de asignación (sección 6) sobre la partición de desarrollo, que mide cuántas anclas positivas recibe cada tornillo según su tamaño.
+El piloto de asignación (sección 6) se hizo sobre la partición de desarrollo antes de congelar el protocolo (está en el mismo commit que el tag `e3-protocolo`). Mide cuántas anclas positivas recibe cada tornillo según su tamaño.
 
 ## 2. Mecanismo
+
+```{figure} figuras/arquitectura_sgw.svg
+:width: 100%
+:name: fig-arquitectura
+
+Arquitectura de Mask R-CNN con la configuración de este repositorio (ResNet-50, FPN, RPN, RoIAlign y cabezas de caja y de máscara) y los dos puntos donde interviene SGW durante el entrenamiento: la asignación de anclas del RPN y la de propuestas de la cabeza RoI. En inferencia la red es idéntica a Mask R-CNN. Generada con `experiments/diagrama_arquitectura.py`.
+```
 
 ### 2.1 Fuente y por qué se transfiere (D2)
 
@@ -135,7 +142,17 @@ En `tests/test_original_model.py`, ejecutado en integración continua:
 | Calibración con el IoU | `test_calibracion_con_iou_en_objetos_grandes` |
 | Proposición 2 en un tornillo de 8 px | `test_mas_tolerante_que_iou_en_tornillos_diminutos` |
 
-Pendiente: la figura de sensibilidad (máximo cociente empírico de SGW y del IoU frente al tamaño del objeto, de 3 a 60 px), en `experiments/verificacion_teorema.py`.
+```{figure} figuras/verificacion_teorema.png
+:width: 85%
+:name: fig-verificacion-teorema
+
+Sensibilidad máxima empírica a 1 px de error de localización frente al lado del tornillo (3 a 60 px), para el IoU y para SGW con κ = 0,45. La línea discontinua es la cota del teorema 1 (b), $1/(\sqrt2\kappa c) = 0{,}39$ por px. Generada con `experiments/verificacion_teorema.py` (`results/teoria/verificacion_teorema.json`).
+```
+
+**Lectura de la figura {numref}`fig-verificacion-teorema`.**
+- SGW nunca supera la cota: su cociente empírico llega como mucho al 54 % de ella con κ = 0,45, y al 51–56 % con κ = 0,225 y 0,9.
+- La sensibilidad del IoU crece sin límite al encoger el tornillo, como predice la proposición 2: es 0,03 por px a 60 px y 0,60 por px a 3 px.
+- Por debajo de unos 5 px de lado, el IoU ya supera la cota de SGW.
 
 ### Honestidad teórica
 

@@ -58,6 +58,12 @@ pytest -q
 | Pruebas automáticas en CI | ✅ modelo, exportación, app y consistencia |
 | Análisis de potencia a priori | 🟡 no se registró antes; se reporta como exploratorio |
 | Repositorio archivado con DOI | ❌ pendiente (Zenodo al publicar) |
+| Declaración del estándar | ✅ `experiments/estandar.md` (copia del protocolo §1, congelado con `e3-protocolo`) |
+| Ficha del modelo y declaración de los datos | ✅ `MODEL_CARD.md` y `data/DATA_STATEMENT.md` |
+| Prueba de humo del despliegue y plan de contingencia | ✅ `results/despliegue/prueba_humo.md` y capturas de las cinco páginas (capítulo 9) |
+| Reproducción independiente por una persona ajena al código | ❌ pendiente (otro integrante, dentro del contenedor) |
+| Verificación de la novedad por un tercero y búsqueda repetida antes de la entrega | ❌ pendiente (capítulo 4) |
+| Declaración de autoría y contribuciones individuales firmada | ❌ pendiente (capítulo 10) |
 
 ## Bibliografía
 

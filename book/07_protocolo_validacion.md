@@ -67,7 +67,15 @@ Este capítulo aplica el protocolo preregistrado (`experiments/protocolo.md`, ta
 - χ² = 146,9 (p = 3 × 10⁻²⁴); F de Iman-Davenport = 38,8 (p = 4 × 10⁻⁴⁷).
 - **SGW tiene el mejor rango medio (2,96).** La diferencia crítica de Nemenyi es CD = 5,73 (q = 3,39).
 - Por Nemenyi, SGW no se distingue de Mask R-CNN, HTC, MS R-CNN, Cascade, PointRend, YOLOv7 y CondInst.
-- Diagrama: `results/confirmatorio/diferencia_critica.png`.
+
+```{figure} figuras/diferencia_critica.png
+:width: 95%
+:name: fig-diferencia-critica
+
+Diagrama de diferencia crítica: rango medio de Friedman de los 15 modelos sobre los 14 grupos de test (1 = mejor). La barra marca CD = 5,73 (Nemenyi, α = 0,05). Dos modelos cuyos rangos difieren en menos que la barra no se distinguen. Generado con `experiments/analisis_confirmatorio.py`.
+```
+
+En la figura {numref}`fig-diferencia-critica`, SGW (en rojo) tiene el mejor rango. Los siete modelos que caen dentro de la barra desde su posición (los cinco de dos etapas, YOLOv7 y CondInst) son estadísticamente indistinguibles de él por este criterio.
 
 ## 3. Hipótesis del mecanismo (H-M) y predicciones secundarias
 
