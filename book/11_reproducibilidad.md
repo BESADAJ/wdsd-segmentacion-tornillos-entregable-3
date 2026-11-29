@@ -82,4 +82,28 @@ Las referencias en BibTeX están en `book/referencias.bib`.
 
 **Uso de herramientas de IA.** El equipo usó un asistente de IA (Claude) como herramienta de apoyo para programar, depurar, redactar y revisar la literatura. Las partes del trabajo en que intervino la IA las supervisó el equipo durante todo el proceso: el código y las cifras se revisaron y se verificaron ejecutándolos. Las decisiones de diseño, de protocolo y de interpretación son del equipo, que responde por cada línea entregada.
 
-Firman: Ivan Berrio, Jose David Castillo y Jaime Besada. 28 de noviembre de 2026.
+Los tres integrantes leyeron esta declaración y están de acuerdo con ella. Firman, el 29 de noviembre de 2026:
+
+````{list-table}
+:widths: 34 33 33
+:align: center
+
+* - ```{image} figuras/firmas/firma_ivan_berrio.jpg
+    :alt: Firma de Ivan Berrio
+    :height: 90px
+    :align: center
+    ```
+  - ```{image} figuras/firmas/firma_jose_castillo.jpeg
+    :alt: Firma de Jose David Castillo
+    :height: 90px
+    :align: center
+    ```
+  - ```{image} figuras/firmas/firma_jaime_besada.png
+    :alt: Firma de Jaime Besada
+    :height: 90px
+    :align: center
+    ```
+* - **Ivan Berrio**
+  - **Jose David Castillo**
+  - **Jaime Besada**
+````
